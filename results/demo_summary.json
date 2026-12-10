@@ -1,0 +1,13 @@
+{
+  "records_added": 2,
+  "authorised_read_granted": true,
+  "unauthorised_read_denied": true,
+  "patient_own_read_granted": true,
+  "revoked_access_denied": true,
+  "chain_valid_before_tamper": true,
+  "chain_length_blocks": 9,
+  "access_log_entries": 4,
+  "offchain_tamper_detected": true,
+  "onchain_tamper_detected": true,
+  "chain_valid_after_restore": true
+}
